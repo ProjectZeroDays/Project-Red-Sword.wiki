@@ -1,3 +1,5 @@
+TABLE OF CONTENTS
+
 * [Home](https://github.com/ProjectZeroDays/Project-Red-Sword/wiki)
 * [Advanced Attack Features](https://github.com/ProjectZeroDays/Project-Red-Sword/wiki/Advanced-Attack-Features)
 * [Advanced Data Loss Prevention](https://github.com/ProjectZeroDays/Project-Red-Sword/wiki/Advanced-Data-Loss-Prevention)
